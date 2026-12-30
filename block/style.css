@@ -1,0 +1,58 @@
+.discosave-sdc {
+	box-sizing: border-box;
+	padding: 1.5em;
+	border: 1px solid;
+	border-color: color-mix(in srgb, currentcolor 22%, transparent);
+	border-radius: 16px;
+}
+.discosave-sdc *,
+.discosave-sdc *::before {
+	box-sizing: border-box;
+}
+.discosave-sdc p {
+	margin: 0;
+}
+.discosave-sdc .discosave-sdc-title {
+	margin-bottom: 1em;
+	font-size: 1.2em;
+	font-weight: 700;
+	line-height: 1.3;
+}
+.discosave-sdc-fields {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+	gap: 1em;
+	align-items: end;
+}
+.discosave-sdc-field label {
+	display: block;
+	margin-bottom: 0.35em;
+	font-size: 0.9em;
+	font-weight: 600;
+}
+.discosave-sdc-field input {
+	width: 100%;
+	min-height: 46px;
+	padding: 0.5em 0.75em;
+	border: 1px solid;
+	border-color: color-mix(in srgb, currentcolor 45%, transparent);
+	border-radius: 10px;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+}
+.discosave-sdc-result {
+	margin-top: 1.25em;
+	padding-top: 1.25em;
+	border-top: 1px solid;
+	border-color: color-mix(in srgb, currentcolor 22%, transparent);
+}
+.discosave-sdc .discosave-sdc-pay {
+	margin-bottom: 0.25em;
+	font-size: 1.15em;
+}
+.discosave-sdc-pay strong {
+	font-size: 1.6em;
+	line-height: 1.2;
+	font-variant-numeric: tabular-nums;
+}

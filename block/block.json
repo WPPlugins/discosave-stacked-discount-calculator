@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "discosave/stacked-discount-calculator",
+	"version": "1.0.0",
+	"title": "Stacked Discount Calculator",
+	"category": "widgets",
+	"icon": "tag",
+	"description": "Shows what shoppers really pay when one discount comes off after another.",
+	"keywords": [ "discount", "percentage", "sale" ],
+	"textdomain": "discosave-stacked-discount-calculator",
+	"attributes": {
+		"title": { "type": "string" },
+		"currency": { "type": "string", "default": "" },
+		"price": { "type": "number", "default": 100 },
+		"first": { "type": "number", "default": 20 },
+		"second": { "type": "number", "default": 10 },
+		"showDelivery": { "type": "boolean", "default": false }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide" ],
+		"color": { "background": true, "text": true },
+		"spacing": { "margin": true }
+	},
+	"editorScript": "file:./editor.js",
+	"viewScript": "file:./view.js",
+	"style": "file:./style.css"
+}
